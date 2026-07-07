@@ -1,16 +1,14 @@
-## Hi there 👋
+## Salut je suis Chercy 👋
+Étudiant en Génie Logiciel à Bujumbura, en train de me spécialiser en Frontend Development & UI/UX.
 
-<!--
-**daniprocoder/daniprocoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔭 Ce sur quoi je travaille en ce moment
+- Apprentissage du HTML (bientôt le CSS)
+- Construction de mon portfolio
+- Apprentissage de Git/GitHub
 
-Here are some ideas to get you started:
+## 🛠️ Technologies
+- HTML
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Me contacter
+- LinkedIn : (Chercy Hercule Itangiteka)[https://www.linkedin.com/in/chercy-hercule-itangiteka-676623310/]
+
