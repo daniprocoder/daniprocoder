@@ -10,5 +10,5 @@
 - HTML
 
 ## 📫 Me contacter
-- LinkedIn : (Chercy Hercule Itangiteka)[https://www.linkedin.com/in/chercy-hercule-itangiteka-676623310/]
+- LinkedIn : (Chercy Hercule Itangiteka) [https://www.linkedin.com/in/chercy-hercule-itangiteka-676623310/]
 
